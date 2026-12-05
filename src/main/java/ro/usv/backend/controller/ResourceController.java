@@ -1,4 +1,4 @@
-java package ro.usv.backend.controller;
+package ro.usv.backend.controller;
 
 import jakarta.validation.Valid;
 import java.util.List;

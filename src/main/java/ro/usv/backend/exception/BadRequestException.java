@@ -1,4 +1,4 @@
-java
+
 package ro.usv.backend.exception;
 
 public class BadRequestException extends RuntimeException {

@@ -1,4 +1,4 @@
-java
+
         package ro.usv.backend.dto;
 
 import jakarta.validation.constraints.NotBlank;

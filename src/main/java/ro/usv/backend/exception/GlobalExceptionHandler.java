@@ -1,4 +1,4 @@
-java
+
         package ro.usv.backend.exception;
 
 import java.util.Map;
